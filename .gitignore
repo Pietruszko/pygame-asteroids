@@ -12,5 +12,6 @@ wheels/
 # Other
 .python-version
 game_state.jsonl
+game_events.jsonl
 pyproject.toml
 uv.lock
